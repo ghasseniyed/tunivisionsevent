@@ -1,0 +1,10 @@
+{
+  "name": "tunivisions/pre-event-secure",
+  "description": "Tunivisions Pre-Event — secure, branded, animated",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": { "psr-4": { "App\\": "src/" } }
+}

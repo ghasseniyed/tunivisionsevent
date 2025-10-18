@@ -1,0 +1,15 @@
+/vendor/
+/node_modules/
+.env
+.env.*
+/storage/*
+!/storage/.gitkeep
+!/storage/db/.gitkeep
+!/storage/submissions/.gitkeep
+!/storage/logs/.gitkeep
+!/storage/security/.gitkeep
+*.code-workspace
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../../src/boot.php'; require_once __DIR__.'/../../src/auth_admin.php'; admin_logout(); header('Location: /admin/login.php');

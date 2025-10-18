@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../../src/boot.php'; require_once __DIR__.'/../../src/auth_club.php'; club_logout(); header('Location: /foundation.php');
