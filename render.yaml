@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: tunivisions-pre-event
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /foundation.php
+    envVars:
+      - key: SMTP_ENABLED
+        value: "1"
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_SECURE
+        value: "tls"
+      - key: SMTP_FROM
+        value: "no-reply@tunivisions.tn"
+      - key: SMTP_FROM_NAME
+        value: "Tunivisions"
+      - key: SMTP_TO
+        value: "iyed.gharsalli@esprit.tn"
